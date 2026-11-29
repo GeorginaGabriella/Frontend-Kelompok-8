@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React, { useState } from "react";
 import Link from "next/link";
@@ -17,6 +17,11 @@ const navItems = [
   { id: "menu", label: "Menu", href: "/#menu" },
   { id: "favorit", label: "Favorit", href: "/#favorit" },
   { id: "about", label: "About", href: "/#about" },
+  {
+    id: "customer-service",
+    label: "Customer Service",
+    href: "/#customer-service",
+  },
   { id: "faq", label: "FAQ", href: "/#faq" },
 ];
 
@@ -45,7 +50,9 @@ export default function Header({
             <a
               key={item.id}
               href={item.href}
-              className={`nav-link ${activeSection === item.id ? "active" : ""}`.trim()}
+              className={`nav-link ${
+                activeSection === item.id ? "active" : ""
+              }`.trim()}
             >
               {item.label}
             </a>
@@ -68,7 +75,11 @@ export default function Header({
             type="button"
             className="profile-button"
             id="profileButton"
-            title={currentUser ? `Profil (${currentUser.name})` : "Login / Register"}
+            title={
+              currentUser
+                ? `Profil (${currentUser.name})`
+                : "Login / Register"
+            }
             onClick={onProfileClick}
           >
             👤
@@ -79,6 +90,7 @@ export default function Header({
             className="menu-toggle"
             id="menuToggle"
             aria-label="Toggle navigasi mobile"
+            aria-expanded={mobileMenuOpen}
             onClick={() => setMobileMenuOpen((prev) => !prev)}
           >
             ☰
@@ -87,7 +99,9 @@ export default function Header({
       </div>
 
       <div
-        className={`mobile-nav ${mobileMenuOpen ? "show" : ""}`.trim()}
+        className={`mobile-nav ${
+          mobileMenuOpen ? "show" : ""
+        }`.trim()}
         id="mobileNav"
       >
         {navItems.map((item) => (

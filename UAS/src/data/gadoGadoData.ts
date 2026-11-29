@@ -1,4 +1,9 @@
-import { FaqItem, MenuItem, SiteContent, UserAccount } from "@/types";
+﻿import {
+  FaqItem,
+  MenuItem,
+  SiteContent,
+  UserAccount,
+} from "@/types";
 
 export const initialMenus: MenuItem[] = [
   {
@@ -40,8 +45,8 @@ export const initialMenus: MenuItem[] = [
       "Pilihan sederhana dengan sayuran rebus, tahu, tempe, dan saus kacang.",
     description:
       "Pilihan gado-gado sederhana dengan bahan yang mudah ditemukan seperti sayuran rebus, tahu, tempe, dan saus kacang.",
-    cardIngredients: ["🥬 Sayuran", "🥜 Kacang", "🍘 Tahu"],
-    ingredients: ["🥬 Sayuran", "🥜 Saus Kacang", "🍘 Tahu", "🍢 Tempe"],
+    cardIngredients: ["🥬 Sayuran", "🥜 Kacang", "🍢 Tahu"],
+    ingredients: ["🥬 Sayuran", "🥜 Saus Kacang", "🍢 Tahu", "🍢 Tempe"],
     price: "Rp 12.000–20.000",
     location: "Jakarta dan kota-kota Indonesia",
     city: "Jakarta",
@@ -88,8 +93,8 @@ export const initialMenus: MenuItem[] = [
       "Perpaduan sayuran, tahu, tempe, dan bahan pelengkap dengan karakter khas Malang.",
     description:
       "Perpaduan sayuran, tahu, tempe, dan bahan pelengkap dengan karakter khas Malang.",
-    cardIngredients: ["🥬 Sayuran", "🍘 Tahu", "🥜 Kacang"],
-    ingredients: ["🥬 Sayuran", "🍘 Tahu", "🥜 Saus Kacang", "🥚 Telur"],
+    cardIngredients: ["🥬 Sayuran", "🍢 Tahu", "🥜 Kacang"],
+    ingredients: ["🥬 Sayuran", "🍢 Tahu", "🥜 Saus Kacang", "🥚 Telur"],
     price: "Rp 15.000–25.000",
     location: "Malang, Jawa Timur",
     city: "Malang",
@@ -102,7 +107,7 @@ export const initialMenus: MenuItem[] = [
     name: "Gado-Gado Betawi",
     searchName: "gado-gado betawi",
     kategori: "betawi",
-    group: "betawi",
+    group: "lainnya",
     regionBadge: "BETAWI",
     categoryLabel: "JAKARTA",
     region: "BETAWI",
@@ -148,7 +153,7 @@ export const initialMenus: MenuItem[] = [
     name: "Gado-Gado Solo",
     searchName: "gado-gado solo",
     kategori: "jawa",
-    group: "jawa",
+    group: "lainnya",
     regionBadge: "SOLO",
     categoryLabel: "JAWA TENGAH",
     region: "SOLO",
@@ -182,8 +187,8 @@ export const initialMenus: MenuItem[] = [
       "Variasi gado-gado dengan cita rasa daerah Bangka yang khas.",
     description:
       "Variasi gado-gado dengan cita rasa daerah Bangka yang menggunakan berbagai bahan pelengkap.",
-    cardIngredients: ["🥬 Sayuran", "🥜 Kacang", "🍘 Tahu"],
-    ingredients: ["🥬 Sayuran", "🥜 Saus Kacang", "🍘 Tahu", "🌱 Tauge"],
+    cardIngredients: ["🥬 Sayuran", "🥜 Kacang", "🍢 Tahu"],
+    ingredients: ["🥬 Sayuran", "🥜 Saus Kacang", "🍢 Tahu", "🌱 Tauge"],
     price: "Rp 15.000–25.000",
     location: "Pangkalpinang dan wilayah Bangka Belitung",
     city: "Pangkalpinang",
@@ -207,7 +212,7 @@ export const initialMenus: MenuItem[] = [
     description:
       "Perpaduan sayuran dengan karakter bumbu yang terinspirasi dari cita rasa Padang.",
     cardIngredients: ["🥬 Sayuran", "🥜 Kacang", "🌶️ Bumbu"],
-    ingredients: ["🥬 Sayuran", "🥜 Saus Kacang", "🌶️ Bumbu", "🍘 Tahu"],
+    ingredients: ["🥬 Sayuran", "🥜 Saus Kacang", "🌶️ Bumbu", "🍢 Tahu"],
     price: "Rp 15.000–27.000",
     location: "Padang, Sumatra Barat",
     city: "Padang",
@@ -231,7 +236,7 @@ export const initialMenus: MenuItem[] = [
     description:
       "Kreasi gado-gado dengan sentuhan bahan dan cita rasa khas Bali serta berbagai komponen sayuran.",
     cardIngredients: ["🥬 Sayuran", "🥜 Kacang", "🌿 Rempah"],
-    ingredients: ["🥬 Sayuran", "🥜 Saus Kacang", "🌿 Rempah", "🍘 Tahu"],
+    ingredients: ["🥬 Sayuran", "🥜 Saus Kacang", "🌿 Rempah", "🍢 Tahu"],
     price: "Rp 18.000–30.000",
     location: "Denpasar dan kawasan kuliner Bali",
     city: "Denpasar",
@@ -244,7 +249,7 @@ export const initialMenus: MenuItem[] = [
     name: "Gado-Gado Sunda",
     searchName: "gado-gado sunda",
     kategori: "sunda",
-    group: "sunda",
+    group: "lainnya",
     regionBadge: "SUNDA",
     categoryLabel: "JAWA BARAT",
     region: "SUNDA",
@@ -255,7 +260,7 @@ export const initialMenus: MenuItem[] = [
     description:
       "Perpaduan sayuran segar dan bumbu kacang dengan karakter khas Sunda.",
     cardIngredients: ["🥬 Sayuran", "🥜 Kacang", "🌿 Lalapan"],
-    ingredients: ["🥬 Sayuran", "🥜 Saus Kacang", "🌿 Lalapan", "🍘 Tahu"],
+    ingredients: ["🥬 Sayuran", "🥜 Saus Kacang", "🌿 Lalapan", "🍢 Tahu"],
     price: "Rp 15.000–25.000",
     location: "Bandung dan wilayah Jawa Barat",
     city: "Bandung",
@@ -263,8 +268,201 @@ export const initialMenus: MenuItem[] = [
     benefits:
       "Sayuran segar memberi serat; kacang dan tahu menyumbang protein nabati.",
   },
-];
+    // MENU SAMPINGAN: MINUMAN DAN DESSERT
 
+  {
+    slug: "es-cendol",
+    name: "Es Cendol",
+    searchName: "es cendol",
+    kategori: "minuman-tradisional",
+    group: "minuman",
+    regionBadge: "NUSANTARA",
+    categoryLabel: "MINUMAN",
+    region: "JAWA BARAT",
+    rating: "4.9",
+    image: "/images/cendol.png",
+    shortDescription:
+      "Minuman segar berisi buliran cendol pandan, santan gurih, dan sirup gula merah.",
+    description:
+      "Es cendol adalah minuman penutup tradisional khas Indonesia yang terbuat dari tepung beras beraroma pandan, disajikan dengan santan segar dan gula aren cair.",
+    cardIngredients: ["🍃 Pandan", "🥥 Santan", "🍯 Gula Merah"],
+    ingredients: ["🍃 Cendol Pandan", "🥥 Santan", "🍯 Gula Aren", "🧊 Es Batu"],
+    price: "Rp 8.000–15.000",
+    location: "Bandung dan berbagai kota di Indonesia",
+    city: "Bandung",
+    condiments: "Sirup gula merah, santan matang, daun pandan, es serut",
+    benefits:
+      "Memberikan kesegaran instan dan sumber energi cepat dari gula aren alami.",
+  },
+  {
+    slug: "es-teler",
+    name: "Es Teler",
+    searchName: "es teler",
+    kategori: "minuman-tradisional",
+    group: "minuman",
+    regionBadge: "NUSANTARA",
+    categoryLabel: "MINUMAN",
+    region: "JAWA TENGAH",
+    rating: "4.8",
+    image: "/images/es-teler.png",
+    shortDescription:
+      "Perpaduan alpukat, kelapa muda, dan nangka dengan kuah santan manis.",
+    description:
+      "Es teler merupakan koktail buah khas Indonesia berisi potongan alpukat mentega, daging kelapa muda, dan nangka harum yang disiram santan dan kental manis.",
+    cardIngredients: ["🥑 Alpukat", "🥥 Kelapa", "🍈 Nangka"],
+    ingredients: ["🥑 Alpukat", "🥥 Kelapa Muda", "🍈 Nangka", "🥛 Kental Manis", "🧊 Es Serut"],
+    price: "Rp 12.000–20.000",
+    location: "Sukoharjo, Jakarta, dan seluruh Indonesia",
+    city: "Jakarta",
+    condiments: "Santan, kental manis, sirup gula, es serut",
+    benefits:
+      "Alpukat menyediakan lemak sehat dan serat, sementara air kelapa membantu hidrasi.",
+  },
+  {
+    slug: "es-doger",
+    name: "Es Doger",
+    searchName: "es doger",
+    kategori: "minuman-tradisional",
+    group: "minuman",
+    regionBadge: "CIREBON",
+    categoryLabel: "MINUMAN",
+    region: "JAWA BARAT",
+    rating: "4.7",
+    image: "/images/es-doger.png",
+    shortDescription:
+      "Es serut santan merah muda dengan isian tape singkong, ketan hitam, dan pacar cina.",
+    description:
+      "Es doger adalah minuman es serut berbasis santan beraroma coco pandan dari Cirebon/Bandung yang dilengkapi tape singkong, ketan hitam, dan roti tawar.",
+    cardIngredients: ["🥥 Santan", "🍚 Ketan Hitam", "🍠 Tape"],
+    ingredients: ["🥥 Es Santan", "🍚 Ketan Hitam", "🍠 Tape Singkong", "🔴 Pacar Cina", "🍞 Roti Tawar"],
+    price: "Rp 10.000–18.000",
+    location: "Cirebon, Bandung, dan Jakarta",
+    city: "Cirebon",
+    condiments: "Sirup merah coco pandan, santan, kental manis",
+    benefits:
+      "Tape dan ketan hitam mengandung karbohidrat serta hasil fermentasi tradisional.",
+  },
+  {
+    slug: "kue-pukis",
+    name: "Kue Pukis",
+    searchName: "kue pukis",
+    kategori: "dessert",
+    group: "dessert",
+    regionBadge: "BANYUMAS",
+    categoryLabel: "KUE TRADISIONAL",
+    region: "JAWA TENGAH",
+    rating: "4.8",
+    image: "/images/kue-pukis.png",
+    shortDescription:
+      "Kue panggang lembut berbentuk setengah bulan dengan taburan cokelat dan keju.",
+    description:
+      "Kue pukis dibuat dari adonan tepung terigu, telur, ragi, dan santan yang dipanggang dalam cetakan khusus hingga empuk dengan berbagai topping manis.",
+    cardIngredients: ["🌾 Terigu", "🥥 Santan", "🧀 Keju"],
+    ingredients: ["🌾 Tepung Terigu", "🥚 Telur", "🥥 Santan", "🍫 Meses", "🧀 Keju Parut"],
+    price: "Rp 10.000–20.000",
+    location: "Banyumas dan jajanan pasar di seluruh Indonesia",
+    city: "Banyumas",
+    condiments: "Meses cokelat, keju parut, selai, kental manis",
+    benefits:
+      "Menjadi camilan mengenyangkan yang kaya karbohidrat sebagai pendamping minum teh.",
+  },
+  {
+    slug: "kue-putu",
+    name: "Kue Putu",
+    searchName: "kue putu",
+    kategori: "dessert",
+    group: "dessert",
+    regionBadge: "NUSANTARA",
+    categoryLabel: "KUE TRADISIONAL",
+    region: "JAWA",
+    rating: "4.8",
+    image: "/images/kue-putu.png",
+    shortDescription:
+      "Kue kukus tepung beras beraroma pandan dengan isian gula merah lumer dan kelapa parut.",
+    description:
+      "Kue putu adalah kue tradisional yang dikukus di dalam tabung bambu, berisi lelehan gula merah di tengahnya dan disajikan hangat bersama taburan kelapa parut gurih.",
+    cardIngredients: ["🌾 Tepung Beras", "🍯 Gula Merah", "🥥 Kelapa"],
+    ingredients: ["🌾 Tepung Beras", "🍃 Daun Pandan", "🍯 Gula Merah", "🥥 Kelapa Parut"],
+    price: "Rp 8.000–15.000",
+    location: "Penjual keliling dan pasar tradisional di Indonesia",
+    city: "Jakarta",
+    condiments: "Kelapa parut kukus dengan sedikit garam",
+    benefits:
+      "Dikukus tanpa minyak sehingga lebih ringan dengan rasa manis alami dari gula merah.",
+  },
+  {
+    slug: "kue-onde",
+    name: "Kue Onde-Onde",
+    searchName: "kue onde onde",
+    kategori: "dessert",
+    group: "dessert",
+    regionBadge: "MOJOKERTO",
+    categoryLabel: "KUE TRADISIONAL",
+    region: "JAWA TIMUR",
+    rating: "4.8",
+    image: "/images/kue-onde.png",
+    shortDescription:
+      "Bola ketan goreng berbalut biji wijen renyah dengan isian pasta kacang hijau manis.",
+    description:
+      "Onde-onde terbuat dari adonan tepung ketan yang digoreng keemasan dengan lapisan biji wijen di luar dan isian kacang hijau kupas yang lembut di dalam.",
+    cardIngredients: ["🌾 Tepung Ketan", "🫘 Kacang Hijau", "🌰 Wijen"],
+    ingredients: ["🌾 Tepung Ketan", "🫘 Kacang Hijau", "🌰 Biji Wijen", "🍬 Gula"],
+    price: "Rp 10.000–18.000",
+    location: "Mojokerto dan toko kue tradisional",
+    city: "Mojokerto",
+    condiments: "Taburan biji wijen sangrai",
+    benefits:
+      "Kacang hijau di dalamnya menyumbang protein nabati serta serat.",
+  },
+  {
+    slug: "wedang-ronde",
+    name: "Ronde",
+    searchName: "wedang ronde",
+    kategori: "dessert",
+    group: "dessert",
+    regionBadge: "SALATIGA",
+    categoryLabel: "KUE TRADISIONAL",
+    region: "JAWA TENGAH",
+    rating: "4.9",
+    image: "/images/ronde.png",
+    shortDescription:
+      "Bola ketan isi kacang tanah tumbuk yang disajikan dalam kuah jahe hangat.",
+    description:
+      "Ronde adalah hidangan penutup hangat berupa bulatan tepung ketan kenyal berisi kacang sangrai manis yang disiram kuah jahe, serai, dan kolang-kaling.",
+    cardIngredients: ["🫚 Jahe", "🌾 Tepung Ketan", "🥜 Kacang"],
+    ingredients: ["🫚 Kuah Jahe", "🌾 Bola Ketan", "🥜 Kacang Tanah", "🌴 Kolang-Kaling", "🍞 Roti Tawar"],
+    price: "Rp 10.000–18.000",
+    location: "Salatiga, Yogyakarta, dan Bandung",
+    city: "Salatiga",
+    condiments: "Jahe bakar, serai, gula batu atau gula merah",
+    benefits:
+      "Kuah jahe hangat membantu menghangatkan tubuh dan menenangkan tenggorokan.",
+  },
+  {
+    slug: "kue-balok",
+    name: "Kue Balok",
+    searchName: "kue balok",
+    kategori: "dessert",
+    group: "dessert",
+    regionBadge: "BANDUNG",
+    categoryLabel: "KUE TRADISIONAL",
+    region: "JAWA BARAT",
+    rating: "4.8",
+    image: "/images/kue-balok.png",
+    shortDescription:
+      "Kue padat berbentuk balok khas Jawa Barat dengan bagian tengah cokelat lumer.",
+    description:
+      "Kue balok merupakan jajanan klasik khas Bandung dan Garut berbentuk persegi panjang tebal dengan tekstur luar lembut dan isian cokelat lumer di bagian dalam.",
+    cardIngredients: ["🍫 Cokelat", "🌾 Terigu", "🥚 Telur"],
+    ingredients: ["🌾 Tepung Terigu", "🍫 Cokelat Lumer", "🥚 Telur", "🧈 Mentega", "🍬 Gula"],
+    price: "Rp 15.000–25.000",
+    location: "Bandung dan Garut, Jawa Barat",
+    city: "Bandung",
+    condiments: "Saus cokelat lumer, keju, atau taburan gula",
+    benefits:
+      "Memberikan asupan energi tinggi dan cita rasa cokelat pekat sebagai hidangan penutup.",
+  },
+];
 export const defaultSiteContent: SiteContent = {
   heroDescription:
     "Temukan berbagai macam gado-gado dari berbagai daerah di Indonesia dengan cita rasa, bahan, dan keunikan yang berbeda.",
@@ -288,6 +486,26 @@ export const defaultFaqs: FaqItem[] = [
     answer:
       "Buka detail menu dan pilih tombol lokasi untuk melihat hasil pencarian penjual di Google Maps.",
   },
+  {
+    question: "Bagaimana melihat informasi menu?",
+    answer:
+      "Pilih menu yang ingin kamu lihat, lalu buka detailnya untuk membaca deskripsi, bahan, dan informasi lainnya.",
+  },
+  {
+    question: "Bagaimana menyimpan menu favorit?",
+    answer:
+      "Gunakan fitur favorit untuk menyimpan menu yang kamu sukai agar mudah ditemukan kembali.",
+  },
+  {
+    question: "Bagaimana menemukan lokasi penjual?",
+    answer:
+      "Buka detail menu dan gunakan tombol lokasi untuk melihat hasil pencarian penjual di Google Maps.",
+  },
+  {
+    question: "Di mana saya bisa menyampaikan komentar atau keluhan?",
+    answer:
+      "Buka bagian Customer Service di halaman utama. Semua pengunjung bisa menulis komentar dan tim kami akan membalas langsung di sana.",
+  },
 ];
 
 export const adminAccount: UserAccount = {
@@ -300,3 +518,21 @@ export const adminAccount: UserAccount = {
 export function getMenuBySlug(slug: string): MenuItem | undefined {
   return initialMenus.find((item) => item.slug === slug);
 }
+
+export const SIDE_MENU_GROUPS: ReadonlyArray<MenuItem["group"]> = [
+  "minuman",
+  "dessert",
+];
+
+export function isSideMenu(menu: MenuItem): boolean {
+  return SIDE_MENU_GROUPS.includes(menu.group);
+}
+
+export function getMainMenus(menus: MenuItem[]): MenuItem[] {
+  return menus.filter((menu) => !isSideMenu(menu));
+}
+
+export function getSideMenus(menus: MenuItem[]): MenuItem[] {
+  return menus.filter((menu) => isSideMenu(menu));
+}
+

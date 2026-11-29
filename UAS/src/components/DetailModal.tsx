@@ -4,19 +4,22 @@ import React from "react";
 import Link from "next/link";
 import ModalWrapper from "./ModalWrapper";
 import Button from "./Button";
+import MenuComments from "./MenuComments";
 import { MenuItem } from "@/types";
 
 interface DetailModalProps {
   menu: MenuItem | null;
   onClose: () => void;
-  onAddChoice: (name: string) => void;
+  onAddFavorite: (name: string) => void;
+  isFavorite: boolean;
   children?: React.ReactNode;
 }
 
 export default function DetailModal({
   menu,
   onClose,
-  onAddChoice,
+  onAddFavorite,
+  isFavorite,
   children,
 }: DetailModalProps) {
   const googleMapsUrl = menu
@@ -73,21 +76,22 @@ export default function DetailModal({
 
             <div className="modal-facts">
               <div>
-                <span>Harga pasaran</span>
+                <span>Informasi Harga</span>
                 <strong id="modalPrice">{menu.price}</strong>
-                <small>
-                  Perkiraan per porsi; dapat berbeda menurut penjual dan lokasi.
-                </small>
+                <small>Harga yang tercantum merupakan informasi menu.</small>
               </div>
+
               <div>
                 <span>Kondimen</span>
                 <p id="modalCondiments">{menu.condiments}</p>
               </div>
+
               <div>
                 <span>Manfaat Makanan</span>
                 <p id="modalBenefits">{menu.benefits}</p>
                 <small>Informasi umum bahan, bukan klaim medis.</small>
               </div>
+
               <div>
                 <span>Area penjual</span>
                 <p id="modalLocation">{menu.location}</p>
@@ -98,7 +102,7 @@ export default function DetailModal({
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Cari di Google Maps ↗
+                  Cari di Google Maps →
                 </a>
               </div>
             </div>
@@ -107,14 +111,15 @@ export default function DetailModal({
 
             <div style={{ display: "flex", gap: "10px", flexWrap: "wrap" }}>
               <Button
-                variant="primary"
+                variant="secondary"
                 className="modal-add"
                 onClick={() => {
-                  onAddChoice(menu.name);
-                  onClose();
+                  if (!isFavorite) {
+                    onAddFavorite(menu.name);
+                  }
                 }}
               >
-                + Tambahkan ke Pilihan
+                {isFavorite ? "♥ Sudah di Favorit" : "+ Tambahkan ke Favorit"}
               </Button>
 
               <Link
@@ -125,6 +130,12 @@ export default function DetailModal({
                 Halaman Detail Penuh →
               </Link>
             </div>
+
+            <MenuComments
+              key={menu.slug}
+              menuSlug={menu.slug}
+              menuName={menu.name}
+            />
           </div>
         </>
       )}

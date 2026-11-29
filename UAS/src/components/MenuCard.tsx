@@ -1,4 +1,5 @@
 import React from "react";
+import { formatRupiah, parsePriceLabel } from "@/lib/format";
 import { MenuCardProps } from "@/types";
 
 export default function MenuCard({
@@ -6,10 +7,14 @@ export default function MenuCard({
   isFavorite,
   onToggleFavorite,
   onOpenDetail,
-  onAddChoice,
+  onAddFavorite,
   children,
 }: MenuCardProps) {
-  const displayedIngredients = menu.ingredients.slice(0, 3);
+  const displayedIngredients = menu.cardIngredients?.length
+    ? menu.cardIngredients.slice(0, 3)
+    : menu.ingredients.slice(0, 3);
+
+  const unitPrice = parsePriceLabel(menu.price);
 
   return (
     <article
@@ -20,10 +25,14 @@ export default function MenuCard({
     >
       <div className="card-image">
         <img src={menu.image} alt={menu.name} />
+
         <span className="region-badge">{menu.regionBadge}</span>
+
         <button
           type="button"
-          className={`favorite-button ${isFavorite ? "active" : ""}`.trim()}
+          className={`favorite-button ${
+            isFavorite ? "active" : ""
+          }`.trim()}
           data-name={menu.name}
           aria-label={`Tandai ${menu.name} sebagai favorit`}
           onClick={() => onToggleFavorite(menu.name)}
@@ -40,12 +49,17 @@ export default function MenuCard({
 
         <h3>{menu.name}</h3>
 
-        <p>{menu.description}</p>
+        <p>{menu.shortDescription || menu.description}</p>
 
         <div className="ingredients">
           {displayedIngredients.map((item) => (
             <span key={item}>{item}</span>
           ))}
+        </div>
+
+        <div className="card-price">
+          <strong>{formatRupiah(unitPrice)}</strong>
+          <small>/ porsi</small>
         </div>
 
         {children}
@@ -58,13 +72,15 @@ export default function MenuCard({
           >
             Detail
           </button>
+
           <button
             type="button"
             className="add-button"
             data-name={menu.name}
-            onClick={() => onAddChoice(menu.name)}
+            onClick={() => onAddFavorite(menu.name)}
+            disabled={isFavorite}
           >
-            + Tambah
+            {isFavorite ? "♥ Sudah Favorit" : "+ Tambah Favorit"}
           </button>
         </div>
       </div>
